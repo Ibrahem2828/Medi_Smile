@@ -1,0 +1,11 @@
+{
+    "username": "Admin1",
+    "password": "Admin@2468",
+    "email": "admin1@example.com",
+    "role": "admin",
+    "first_name": "Ibrahim",
+    "last_name": "Saad Alden",
+    "gender": "male",
+    "birth_date": "2002-10-13"
+}
+
